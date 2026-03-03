@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Product Management - Frontend</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Product Management</h1>
+
+      <section class="card">
+        <h2>Add Category</h2>
+        <form id="category-form">
+          <input type="text" id="category-name" placeholder="Category name" required />
+          <button type="submit">Add Category</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Add Product</h2>
+        <form id="product-form">
+          <input type="text" id="product-name" placeholder="Product name" required />
+          <input type="number" id="product-price" placeholder="Price" step="0.01" required />
+          <select id="product-category" required>
+            <option value="">-- Select Category --</option>
+          </select>
+          <button type="submit">Add Product</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Products</h2>
+        <table id="products-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Price</th>
+              <th>Category</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

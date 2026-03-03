@@ -1,0 +1,64 @@
+:root{
+  --bg:#f6f8fb;
+  --card:#fff;
+  --accent:#2b6ef6;
+  --danger:#e74c3c;
+}
+*
+{box-sizing:border-box}
+
+body{
+    font-family:Inter,Segoe UI,Arial,sans-serif;
+    background:var(--bg);
+    margin:0;
+    padding:20px
+}
+.container{
+    max-width:900px;
+    margin:0 auto
+}
+h1{
+    margin:0 0 16px
+}
+.card{
+    background:var(--card);
+    padding:16px;
+    border-radius:8px;
+    margin-bottom:16px;
+    box-shadow:0 1px 3px rgba(0,0,0,.06)
+}
+form{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap
+}
+input,select{
+    padding:8px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    min-width:180px
+}
+button{
+    padding:8px 12px;
+    border-radius:6px;
+    border:none;
+    background:var(--accent);
+    color:#fff;
+    cursor:pointer}
+button.danger{
+    background:var(--danger)
+}
+table{
+    width:100%;
+    border-collapse:collapse
+}
+th,td{
+    text-align:left;
+    padding:8px;
+    border-bottom:1px solid #eee}
+thead th{background:#fafafa}
+
+@media (max-width:600px){
+  input,select{min-width:100%}
+  form{flex-direction:column}
+}
